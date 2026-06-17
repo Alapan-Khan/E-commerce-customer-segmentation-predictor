@@ -1,0 +1,5 @@
+Model,Accuracy,F1_Score,ROC_AUC
+LightGBM,97.2,0.97,0.999
+XGBoost,96.8,0.97,0.998
+Random Forest,96.1,0.96,0.997
+Logistic Regression,91.4,0.91,0.981
